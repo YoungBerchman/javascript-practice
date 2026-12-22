@@ -88,3 +88,26 @@ for (let i = str.length - 1; i >= 0; i--) {
   reverse += str[i];
 }
 console.log(reverse);
+
+// 9
+// Count the vowels in a string like "Berchman"
+let vow = "Berchman";
+let vow1 = 0;
+for (let i = vow.length - 1; i >= 0; i--) {
+  if (
+    vow[i] === "a" ||
+    vow[i] === "e" ||
+    vow[i] === "i" ||
+    vow[i] === "o" ||
+    vow[i] === "u"
+  ) {
+    vow1 += 1;
+  }
+}
+console.log(vow1);
+
+// 10
+// print stars in increasing rows
+for (let row = 1; row <= 10; row++) {
+  console.log("*".repeat(row));
+}
