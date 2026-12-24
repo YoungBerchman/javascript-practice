@@ -277,3 +277,16 @@ robot1(receive);
 robot1(function () {
   console.log("praise");
 });
+
+// HOISTING
+
+sayHello();
+
+function sayHello() {
+  console.log("john");
+}
+
+// sayP();
+// const sayP = function () {
+//   console.log("john");
+// };
